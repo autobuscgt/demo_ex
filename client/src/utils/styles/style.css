@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --main-color: #caa1e7;
+    --sec-color: #161617;
+}
+
+.auth-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.auth-form {
+    border: 1px solid;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    width: 500px;
+    padding: 25px;
+    
+    gap: 20px;
+    border: 1px solid var(--sec-color);
+
+    h1 {
+        border-left: 5px solid var(--main-color);
+        padding: 10px;
+    }
+
+    .auth-content {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    input,
+    button {
+        height: 45px;
+        border: 1px solid var(--sec-color);
+        padding: 5px;
+    }
+    button{
+        border: none;
+        background-color: var(--main-color);
+    }
+}
