@@ -8,12 +8,14 @@ const app = express();
 const cors = require('cors');
 const sequelize = require('./config/database')
 const models = require('./models/index')
-const router = require('./routes/index')
+const router = require('./routes/index');
+const fileUpload = require('express-fileupload');
 
+app.use(fileUpload({}))
 app.use(express.json());
 app.use(cors({ origin: '*' }))
 app.use('/api', router)
-app.use(express.static('static'))
+app.use('/static', express.static(path.join(__dirname, 'static')));
 
 async function start() {
     try {

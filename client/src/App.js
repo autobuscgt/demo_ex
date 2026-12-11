@@ -1,13 +1,12 @@
 import { Route, Routes } from "react-router-dom";
-import Homepage from './pages/Homepage';
-import Authpage from './pages/Authpage';
 import './utils/styles/style.css'
+import { routes } from "./utils/routes";
 function App() {
   return (
     <Routes>
-      <Route path="/" Component={Homepage}></Route>
-      <Route path="/register" Component={Authpage}></Route>
-      <Route path="/login" Component={Authpage}></Route>
+      {routes.map(curr_route => (
+        <Route path={curr_route.path} Component={curr_route.Component} />
+      ))}
     </Routes>
   );
 }

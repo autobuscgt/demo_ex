@@ -1,0 +1,26 @@
+import Auth from "../pages/Authpage";
+import Homepage from "../pages/Homepage";
+import { ABOUT_ME, AUTH_ROUTE, HOMEPAGE_ROUTE, REGISTER_ROUTE } from "./consts";
+
+export const routes = [
+    {
+        path: AUTH_ROUTE,
+        Component: Auth,
+        name: 'Авторизация'
+    },
+    {
+        path: REGISTER_ROUTE,
+        Component: Auth,
+        name: 'Регистрация'
+    },
+    {
+        path: HOMEPAGE_ROUTE,
+        Component: Homepage,
+        name: 'Главная страница'
+    },
+    {
+        path: ABOUT_ME,
+        Component: Auth,
+        name: 'Обо мне'
+    },
+]

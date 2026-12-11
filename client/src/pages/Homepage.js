@@ -1,7 +1,15 @@
-function Homepage (){
+import Cards from "../components/Cards";
+import NavBar from "../components/NavBar";
+
+function Homepage() {
+    
     return (
         <div>
-            HOMEPAGE
+            <NavBar />
+                <div className="banner">
+                    CAR DEALERSHIP
+                </div>
+            <Cards/>
         </div>
     )
 }
