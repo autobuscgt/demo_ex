@@ -1,7 +1,8 @@
 import Auth from "../pages/Authpage";
 import CarPage from "../pages/CarPage";
 import Homepage from "../pages/Homepage";
-import { ABOUT_ME, AUTH_ROUTE, CAR_PAGE_ROUTE, HOMEPAGE_ROUTE, REGISTER_ROUTE } from "./consts";
+import NewYear from "../pages/NewYearPage";
+import { ABOUT_ME, AUTH_ROUTE, CAR_PAGE_ROUTE, HOMEPAGE_ROUTE, NEWYEAR_ROUTE, REGISTER_ROUTE } from "./consts";
 
 export const routes = [
     {
@@ -27,5 +28,9 @@ export const routes = [
     {
         path:CAR_PAGE_ROUTE,
         Component: CarPage
+    },
+    {
+        path:NEWYEAR_ROUTE,
+        Component: NewYear
     }
 ]
