@@ -1,6 +1,14 @@
+import {makeAutoObservable} from 'mobx'
 export class UserStore {
     constructor() {
-        user = {};
-        isAuth = false
+        user = {} || null;
+        isAuth = false;
+        makeAutoObservable(this);
+    }
+    setUser() {
+
+    }
+    setIsAuth(bool) {
+        isAuth = bool;
     }
 }

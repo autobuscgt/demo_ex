@@ -2,6 +2,7 @@ import axios from "axios"
 
 export const API_URL = 'http://localhost:3000/api'
 export const API_PHOTO_URL = 'http://localhost:3000/static/'
+// 'https://9ccmljfj-3000.euw.devtunnels.ms/static/'
 
 const token = localStorage.getItem('token');
 

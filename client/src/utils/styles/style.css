@@ -11,10 +11,6 @@
     --border-color: #80808040;
 }
 
-body {
-    margin: 10px 10px;
-}
-
 .auth-container {
     color: var(--sec-color);
     display: flex;
@@ -23,16 +19,19 @@ body {
     align-items: center;
     height: 100vh;
 }
-.auth-footer{
+
+.auth-footer {
     display: grid;
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
     justify-items: center;
     align-items: center;
-    button{
+
+    button {
         width: 100%;
         color: white;
     }
 }
+
 .auth-form {
     border: 1px solid grey;
     display: flex;
@@ -79,7 +78,7 @@ body {
 .cards-container {
     gap: 10px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
 }
 
 .card {
@@ -87,6 +86,7 @@ body {
     flex-direction: column;
     justify-content: space-between;
     padding: 20px;
+    /* border-radius: 15px; */
     border: 1px solid #80808040;
     width: 100%;
 
@@ -104,20 +104,40 @@ body {
         color: white;
         border: none;
         transition: 0.2s;
+        cursor: pointer;
     }
-    button:hover{
+
+    button:hover {
         opacity: 0.7;
         transition: 0.2s;
     }
 }
 
 .search-box {
-    input{
+    input {
         border: 1px solid var(--border-color);
         width: 100%;
         padding: 15px;
         margin: 10px 0px;
     }
+}
+
+.search-box.dark {
+    input {
+        background-color: var(--sec-color);
+        border: 1px solid var(--border-color);
+    }
+}
+
+.main-container {
+    padding: 15px;
+    transition: 0.2s;
+}
+
+.main-container.dark {
+    transition: 0.2s;
+    background-color: #0b0b0b;
+    color: #ffffff;
 }
 
 .navbar {
@@ -142,4 +162,55 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.current-page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.current-page-card {
+    button {
+        width: 100%;
+        background-color: var(--main-color);
+        color: white;
+        border: none;
+        padding: 15px;
+    }
+}
+
+.inner-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+    .inner-card {
+        display: flex;
+        padding: 15px;
+        flex-direction: column;
+        border: 1px solid var(--border-color);
+    }
+}
+
+.toggle-theme {
+    background-image: url('../icons/sun.svg');
+    background-size: 100%;
+    width: 80px;
+    height: 80px;
+    background-color: var(--main-color);
+    border-radius: 500px;
+    cursor: pointer;
+    border: none;
+    
+    transition: 0.2s;
+}
+
+.toggle-theme.dark {
+    background-image: url('../icons/moon.svg');
+    background-color: var(--sec-color);
+    transition: 0.2s;
+
 }

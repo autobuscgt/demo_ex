@@ -1,0 +1,14 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="99.5" cy="99.5" r="50.5" fill="#87B9DD"/>
+<path d="M99.5001 49C127.39 49.0001 150 71.6097 150 99.5C150 127.39 127.39 150 99.5001 150C98.7858 150 98.7402 148.965 99.4377 148.811C122.07 143.813 139 123.635 139 99.5C139 75.3654 122.07 55.1858 99.4376 50.1885C98.7401 50.0345 98.7858 49 99.5001 49Z" fill="black" fill-opacity="0.25"/>
+<circle cx="84.5" cy="77.5" r="10.5" fill="black" fill-opacity="0.25"/>
+<circle cx="84.5" cy="77.5" r="11.5" stroke-width="2" stroke="black" stroke-opacity="0.05"/>
+<circle cx="115.778" cy="99.7782" r="5.5" fill="black" fill-opacity="0.25"/>
+<circle cx="115.778" cy="99.7782" r="7" stroke-width="3" stroke="black" stroke-opacity="0.05"/>
+<circle cx="64.5" cy="101.5" r="5.5" fill="black" fill-opacity="0.25"/>
+<circle cx="64.5" cy="101.5" r="6" stroke="black" stroke-opacity="0.05"/>
+<circle cx="106.243" cy="124.243" r="3" fill="black" fill-opacity="0.25"/>
+<circle cx="106.243" cy="124.243" r="4.5" stroke-width="3" stroke="black" stroke-opacity="0.05"/>
+<circle cx="79" cy="122" r="5" fill="black" fill-opacity="0.25"/>
+<circle cx="79" cy="122" r="6" stroke-width="2" stroke="black" stroke-opacity="0.05"/>
+</svg>

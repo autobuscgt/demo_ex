@@ -11,7 +11,7 @@ function Auth() {
     const [phone, setPhone] = useState('');
     const [error, setError] = useState(null)
     const location = useLocation();
-
+    
     const isRegister = location.pathname === REGISTER_ROUTE;
     const route = location.pathname === '/register' ? 'register' : 'login';
 
@@ -32,6 +32,7 @@ function Auth() {
     return (
         <div className="auth-container">
             <div className="auth-form">
+                <button onClick={() => navigate(-1)} style={{color:"white"}}>Назад</button>
                 <h1> {location.pathname === '/login' ? 'LOGIN' : 'REGISTER'} </h1>
                 <div className="auth-content">
                     <input placeholder="Логин" value={login} onChange={(e) => setLogin(e.target.value)} />
